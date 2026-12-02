@@ -1,5 +1,7 @@
 // Nonogram solver — golfed hybrid: BP (weighted-DP marginals) + exact line
 // propagation + probing + placement-branch DFS. Own code, written dense.
+// Nonogram solver: loopy belief propagation (exact-DP line marginals) + batch
+// decimation + probing + placement-branch DFS. Deterministic work budget.
 import{readdirSync as A,readFileSync as B,mkdirSync as C,writeFileSync as D}from"node:fs";
 const U=0,V=1,X=2,K=80,J=40;
 let a=new Int32Array(K+1),b=new Int32Array(K+1),c=new Uint8Array((J+1)*(K+1)),d=new Uint8Array((J+1)*(K+2)),e=new Int32Array(K+1),f=new Uint8Array(K),g=new Int8Array(K),h=new Int8Array(K),i=new Uint8Array(K),j=new Uint8Array(K),ca=new Float64Array(K+1),cb=new Float64Array(K+1),m=new Float64Array((J+1)*(K+1)),n=new Float64Array((J+1)*(K+2)),o=new Float64Array(K+1),p=new Float64Array(K+1),q=new Float64Array(K),sn=new Int32Array(K*K),s=0,W=2e6;
